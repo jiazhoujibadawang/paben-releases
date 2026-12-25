@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "1.2.8",
-  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.8/JAFetcher-1.2.8.apk",
-  "sha256": "9345e216b110c923e5c89d6218bd0b05178c3c5f48bf301541b397c1c80478a8",
-  "notes": "JAFetcher 1.2.8\n- E站详情页现在显示评论：作者、时间、正文（从画廊页面解析，缓存 10 分钟）\n- 没有评论或抓取失败时评论卡自动隐藏，不影响详情其它内容\n- JM 评论保持原样；E站评论暂不支持分页（只显示首页拿到的）\n- 其余与 1.2.7 相同\n\n提示：不想装这一版可点「跳过此版本」。",
+  "versionCode": 72,
+  "versionName": "1.2.9",
+  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.9/JAFetcher-1.2.9.apk",
+  "sha256": "50e3a74120b9d03b7efecd9403c7740a73d64e585ec635402915de385f04e80d",
+  "notes": "JAFetcher 1.2.9\n- 新增独立界面「屏蔽标签管理」（主页右下角漏斗按钮打开）：列出所有已屏蔽标签，可勾选后批量解除，或一键清空全部\n- 支持全选 / 取消全选，按钮实时显示已勾选数量\n- 空态提示：在详情页长按标签即可屏蔽\n- 其余与 1.2.8 相同\n\n提示：不想装这一版可点「跳过此版本」。",
   "force": false
 }
