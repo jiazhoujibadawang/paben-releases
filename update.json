@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "1.2.6",
-  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.6/JAFetcher-1.2.6.apk",
-  "sha256": "62ee4a641cb825bc59a1280b032a69edd3336f9f9c444028d4ab6233bc47bfce",
-  "notes": "JAFetcher 1.2.6\n- 修复：红色 ⚠ / 黄色 i 角标出现后，封面右上角「作品类型（类别）」角标被挤掉/显示异常\n- 新布局：类别单独固定在右上角第一行；红 ⚠ 与黄 i 改为在它下面一行的**横向并排**\n- 三个角标同时出现也不会超出封面，类别永远可见\n- 其余与 1.2.5 相同\n\n提示：不想装这一版可点「跳过此版本」。",
+  "versionCode": 70,
+  "versionName": "1.2.7",
+  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.7/JAFetcher-1.2.7.apk",
+  "sha256": "5e55a345792755a2c4b2d73a37ceae8c16278b0ff2f062918ec237c5363a767c",
+  "notes": "JAFetcher 1.2.7\n- 详情页长按标签可「屏蔽标签」：以后搜索结果自动过滤带该标签的本子（忽略大小写/命名空间）\n- 主页右下角新增漏斗形悬浮按钮：管理已屏蔽标签（可逐条取消/清空全部）\n- 右下角三个悬浮按钮改成正方形小圆角（64×64dp、圆角 8dp），漏斗在最上\n- 右上角类别角标固定，红 ⚠ / 黄 i 并排在其下方（同 1.2.6）\n- 其余与 1.2.6 相同\n\n提示：不想装这一版可点「跳过此版本」。",
   "force": false
 }
