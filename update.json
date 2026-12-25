@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "1.2.10",
-  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.10/JAFetcher-1.2.10.apk",
-  "sha256": "4aa1013744174eb8e1bc81b39bdd85150ee93249d4cde7b8b3db76cbca17764c",
-  "notes": "JAFetcher 1.2.10\n- 修复 P站无法正常读取：R18 模式需要登录（或 403）时不再直接报错，自动回退到全年龄模式继续搜索\n- 「只看 R18」仍然只取 R18；关掉 R18 开关行为不变\n- 同时包含 1.2.9 的屏蔽标签管理独立界面（批量解除/清空）\n- 其余与 1.2.9 相同\n\n提示：不想装这一版可点「跳过此版本」。",
+  "versionCode": 74,
+  "versionName": "1.2.11",
+  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.11/JAFetcher-1.2.11.apk",
+  "sha256": "4b28c99cc1a196477ef02c9457f471fa20521bfdc00aff398466600494b9a612",
+  "notes": "JAFetcher 1.2.11\n- 修复 P站 R18 读不到：网络层统一会话池会丢失 Cookie，现在请求会显式携带登录 Cookie\n- 保留 R18 模式失败时自动回退全年龄（至少能正常搜索）\n- 日志新增 [px] cookie=有/无 方便排查\n- 「只看 R18」仍只取 R18 结果（需要已登录的 PHPSESSID）\n- 其余与 1.2.10 相同\n\n提示：不想装这一版可点「跳过此版本」。",
   "force": false
 }
