@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "1.2.11",
-  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.11/JAFetcher-1.2.11.apk",
-  "sha256": "4b28c99cc1a196477ef02c9457f471fa20521bfdc00aff398466600494b9a612",
-  "notes": "JAFetcher 1.2.11\n- 修复 P站 R18 读不到：网络层统一会话池会丢失 Cookie，现在请求会显式携带登录 Cookie\n- 保留 R18 模式失败时自动回退全年龄（至少能正常搜索）\n- 日志新增 [px] cookie=有/无 方便排查\n- 「只看 R18」仍只取 R18 结果（需要已登录的 PHPSESSID）\n- 其余与 1.2.10 相同\n\n提示：不想装这一版可点「跳过此版本」。",
+  "versionCode": 75,
+  "versionName": "1.2.12",
+  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.12/JAFetcher-1.2.12.apk",
+  "sha256": "5b293a2c64d516b2d16ed55e5755d287ceb2d6a18b04d06f8ba7356e6ded34ab",
+  "notes": "JAFetcher 1.2.12\n- P站封面提速：列表封面改用 360px 缩略图（带正确 Referer），体积大幅减小\n- 首屏 P站封面立即并发加载（8 路），命中磁盘缓存 0 网络，失败占位不阻塞\n- 详情页 illust 与 pages 两个接口并发请求（约 2 倍速）\n- 图片超时缩短为连接 4s / 读取 6s、失败不重试\n- 日志新增 [px][perf] 搜索/封面/详情耗时\n- 其余与 1.2.11 相同\n\n提示：不想装这一版可点「跳过此版本」。",
   "force": false
 }
