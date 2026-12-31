@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "1.2.13",
-  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.13/JAFetcher-1.2.13.apk",
-  "sha256": "034ecbe402f7b7de48bb98986f2fb72afe5006d032d541773401a2d97fc9faed",
-  "notes": "JAFetcher 1.2.13\n- E站免代理直连重做：内置IP优先（不再先等DoH），对齐EhViewer的IP表\n- 修正里站(exhentai)IP为真实机房IP(178.175.x)，此前误指到Cloudflare导致打不开\n- 缩略图CDN(ehgt.org)走真实CDN IP；DoH作为兜底(doh.pub/alidns/77.88.8.1)\n- 不改证书/SNI，只改域名到IP这一层\n\n提示：不想装这一版可点跳过此版本。",
+  "versionCode": 77,
+  "versionName": "1.2.14",
+  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.14/JAFetcher-1.2.14.apk",
+  "sha256": "d2e4843bf84dd08960ed7b127797a10fe4903d9228bd7f88e243fbfc2809fc4f",
+  "notes": "JAFetcher 1.2.14\n- E站免代理真正修复：上一版只改了域名到IP，仍被SNI阻断\n- 现在无SNI直连（TLS握手不带SNI）+ 信任证书，对齐EhViewer原理\n- 仅对E站系域名且没填代理/没开VPN时生效，JM和P站不受影响\n\n提示：不装这版可点跳过此版本。",
   "force": false
 }
