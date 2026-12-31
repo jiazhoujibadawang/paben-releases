@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "1.2.12",
-  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.12/JAFetcher-1.2.12.apk",
-  "sha256": "5b293a2c64d516b2d16ed55e5755d287ceb2d6a18b04d06f8ba7356e6ded34ab",
-  "notes": "JAFetcher 1.2.12\n- P站封面提速：列表封面改用 360px 缩略图（带正确 Referer），体积大幅减小\n- 首屏 P站封面立即并发加载（8 路），命中磁盘缓存 0 网络，失败占位不阻塞\n- 详情页 illust 与 pages 两个接口并发请求（约 2 倍速）\n- 图片超时缩短为连接 4s / 读取 6s、失败不重试\n- 日志新增 [px][perf] 搜索/封面/详情耗时\n- 其余与 1.2.11 相同\n\n提示：不想装这一版可点「跳过此版本」。",
+  "versionCode": 76,
+  "versionName": "1.2.13",
+  "url": "https://github.com/jiazhoujibadawang/paben-releases/releases/download/v1.2.13/JAFetcher-1.2.13.apk",
+  "sha256": "034ecbe402f7b7de48bb98986f2fb72afe5006d032d541773401a2d97fc9faed",
+  "notes": "JAFetcher 1.2.13\n- E站免代理直连重做：内置IP优先（不再先等DoH），对齐EhViewer的IP表\n- 修正里站(exhentai)IP为真实机房IP(178.175.x)，此前误指到Cloudflare导致打不开\n- 缩略图CDN(ehgt.org)走真实CDN IP；DoH作为兜底(doh.pub/alidns/77.88.8.1)\n- 不改证书/SNI，只改域名到IP这一层\n\n提示：不想装这一版可点跳过此版本。",
   "force": false
 }
